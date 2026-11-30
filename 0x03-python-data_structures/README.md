@@ -23,4 +23,5 @@ This project covers Python list operations, indexing, slicing, mutability, list 
 | `7-add_tuple.py` | Adds the first two elements of two tuples with zero-padding |
 | `8-multiple_returns.py` | Returns a tuple containing the length of a string and its first character |
 | `9-max_integer.py` | Finds and returns the largest integer in a list |
+| `10-divisible_by_2.py` | Returns a list of booleans indicating whether each integer is divisible by 2 |
 | `README.md` | Project documentation and file index |
