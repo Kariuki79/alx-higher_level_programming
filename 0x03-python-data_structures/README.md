@@ -1,14 +1,13 @@
 # 0x03. Python - Data Structures: Lists, Tuples
 
 ## Description
-This project covers Python list operations, indexing, slicing, mutability, list comprehensions, tuples, tuple packing and unpacking, and sequence handling.
+This project covers Python list operations, indexing, slicing, mutability, list comprehensions, tuples, tuple packing and unpacking, and sequence handling, along with linked-list palindrome verification in C.
 
 ## Requirements
 * Operating System: Ubuntu 20.04 LTS
-* Python Version: Python 3.8.5
-* Style Guide: `pycodestyle` (version 2.8.*)
-* All files are executable and end with a newline.
-* The first line of all Python scripts is `#!/usr/bin/python3`.
+* Python Version: Python 3.8.5 (`pycodestyle` 2.8.*)
+* C Compiler: `gcc` with `-Wall -Werror -Wextra -pedantic -std=gnu89` (`betty` style)
+* All Python files are executable and end with a newline.
 
 ## File Index
 | File | Description |
@@ -26,4 +25,6 @@ This project covers Python list operations, indexing, slicing, mutability, list 
 | `10-divisible_by_2.py` | Returns a list of booleans indicating whether each integer is divisible by 2 |
 | `11-delete_at.py` | Deletes the item at a specific index in a list in place |
 | `12-switch.py` | Switches the values of variables `a` and `b` using tuple unpacking |
+| `13-is_palindrome.c` | Checks if a singly linked list is a palindrome in C |
+| `lists.h` | Header file containing the `listint_t` struct and function prototypes |
 | `README.md` | Project documentation and file index |
