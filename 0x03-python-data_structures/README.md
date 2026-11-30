@@ -1,7 +1,7 @@
 # 0x03. Python - Data Structures: Lists, Tuples
 
 ## Description
-This project covers Python list operations, indexing, slicing, mutability, list comprehensions, tuples, tuple packing and unpacking, and sequence handling, along with linked-list palindrome verification in C.
+This project covers Python list operations, indexing, slicing, mutability, list comprehensions, tuples, tuple packing and unpacking, and sequence handling, along with linked-list palindrome verification and CPython list inspection in C.
 
 ## Requirements
 * Operating System: Ubuntu 20.04 LTS
@@ -27,4 +27,5 @@ This project covers Python list operations, indexing, slicing, mutability, list 
 | `12-switch.py` | Switches the values of variables `a` and `b` using tuple unpacking |
 | `13-is_palindrome.c` | Checks if a singly linked list is a palindrome in C |
 | `lists.h` | Header file containing the `listint_t` struct and function prototypes |
+| `100-print_python_list_info.c` | Prints size, allocation, and element types of a Python list via CPython API |
 | `README.md` | Project documentation and file index |
