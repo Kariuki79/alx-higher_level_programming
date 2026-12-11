@@ -14,4 +14,5 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | File | Description |
 |---|---|
 | `0-square_matrix_simple.py` | Computes the square value of all integers in a matrix without modifying the input |
+| `1-search_replace.py` | Replaces all occurrences of an element by another in a new list |
 | `README.md` | Project documentation and file index |
