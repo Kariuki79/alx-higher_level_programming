@@ -24,4 +24,5 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | `8-simple_delete.py` | Deletes a key in a dictionary if it exists |
 | `9-multiply_by_2.py` | Returns a new dictionary with all integer values multiplied by 2 |
 | `10-best_score.py` | Returns the key with the largest integer value in a dictionary |
+| `11-multiply_list_map.py` | Returns a new list with all values multiplied by a number using `map` |
 | `README.md` | Project documentation and file index |
