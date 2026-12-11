@@ -21,4 +21,5 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | `5-number_keys.py` | Returns the number of keys in a dictionary |
 | `6-print_sorted_dictionary.py` | Prints a dictionary with top-level keys sorted alphabetically |
 | `7-update_dictionary.py` | Replaces or adds a key/value pair in a dictionary in place |
+| `8-simple_delete.py` | Deletes a key in a dictionary if it exists |
 | `README.md` | Project documentation and file index |
