@@ -18,4 +18,5 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | `2-uniq_add.py` | Adds all unique integers in a list |
 | `3-common_elements.py` | Returns a set of common elements present in two sets |
 | `4-only_diff_elements.py` | Returns a set of all elements present in only one of two sets |
+| `5-number_keys.py` | Returns the number of keys in a dictionary |
 | `README.md` | Project documentation and file index |
