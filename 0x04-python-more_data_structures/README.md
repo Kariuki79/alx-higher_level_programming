@@ -20,4 +20,5 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | `4-only_diff_elements.py` | Returns a set of all elements present in only one of two sets |
 | `5-number_keys.py` | Returns the number of keys in a dictionary |
 | `6-print_sorted_dictionary.py` | Prints a dictionary with top-level keys sorted alphabetically |
+| `7-update_dictionary.py` | Replaces or adds a key/value pair in a dictionary in place |
 | `README.md` | Project documentation and file index |
