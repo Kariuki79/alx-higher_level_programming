@@ -1,14 +1,13 @@
 # 0x04. Python - More Data Structures: Set, Dictionary
 
 ## Description
-This project covers Python sets, dictionaries, set operations, dictionary iteration and comprehension, and functional programming tools including `lambda`, `map`, `filter`, and `reduce`.
+This project covers Python sets, dictionaries, set operations, dictionary iteration and comprehension, functional programming tools (`lambda`, `map`, `filter`, `reduce`), and CPython list and bytes inspection in C.
 
 ## Requirements
 * Operating System: Ubuntu 20.04 LTS
-* Python Version: Python 3.8.5
-* Style Guide: `pycodestyle` (version 2.8.*)
-* All files are executable and end with a newline.
-* The first line of all Python scripts is `#!/usr/bin/python3`.
+* Python Version: Python 3.8.5 (`pycodestyle` 2.8.*)
+* C Compiler: `gcc` with `-Wall -Werror -Wextra -pedantic -std=c99` (`betty` style)
+* All Python files are executable and end with a newline.
 
 ## File Index
 | File | Description |
@@ -26,4 +25,8 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | `10-best_score.py` | Returns the key with the largest integer value in a dictionary |
 | `11-multiply_list_map.py` | Returns a new list with all values multiplied by a number using `map` |
 | `12-roman_to_int.py` | Converts a Roman numeral string into an integer |
+| `100-weight_average.py` | Returns the weighted average of all `(score, weight)` integer tuples |
+| `101-square_matrix_map.py` | Computes the square value of all integers in a matrix using `map` |
+| `102-complex_delete.py` | Deletes all keys associated with a specific value in a dictionary |
+| `103-python.c` | Prints basic info about Python lists and bytes objects via CPython structs |
 | `README.md` | Project documentation and file index |
