@@ -23,4 +23,5 @@ This project covers Python sets, dictionaries, set operations, dictionary iterat
 | `7-update_dictionary.py` | Replaces or adds a key/value pair in a dictionary in place |
 | `8-simple_delete.py` | Deletes a key in a dictionary if it exists |
 | `9-multiply_by_2.py` | Returns a new dictionary with all integer values multiplied by 2 |
+| `10-best_score.py` | Returns the key with the largest integer value in a dictionary |
 | `README.md` | Project documentation and file index |
