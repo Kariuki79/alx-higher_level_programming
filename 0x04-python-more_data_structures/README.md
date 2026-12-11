@@ -1,1 +1,17 @@
-What is your next problem
+# 0x04. Python - More Data Structures: Set, Dictionary
+
+## Description
+This project covers Python sets, dictionaries, set operations, dictionary iteration and comprehension, and functional programming tools including `lambda`, `map`, `filter`, and `reduce`.
+
+## Requirements
+* Operating System: Ubuntu 20.04 LTS
+* Python Version: Python 3.8.5
+* Style Guide: `pycodestyle` (version 2.8.*)
+* All files are executable and end with a newline.
+* The first line of all Python scripts is `#!/usr/bin/python3`.
+
+## File Index
+| File | Description |
+|---|---|
+| `0-square_matrix_simple.py` | Computes the square value of all integers in a matrix without modifying the input |
+| `README.md` | Project documentation and file index |
